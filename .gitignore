@@ -1,0 +1,15 @@
+# .NET build output
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+.vs/
+
+# Publish output
+publish/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
