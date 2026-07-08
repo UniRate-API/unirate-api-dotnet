@@ -141,19 +141,72 @@ This path is also the recommended one when using `IHttpClientFactory`.
 - [unirate-api-swift](https://github.com/UniRate-API/unirate-api-swift)
 
 <!-- unirate-ecosystem-footer:start -->
-## Other UniRate clients
+## UniRate ecosystem
 
-UniRate ships official client libraries and framework integrations across the
-ecosystem. The repos below are all maintained under the
+UniRate ships official integrations for 40+ ecosystems, all maintained under the
 [UniRate-API](https://github.com/UniRate-API) org.
 
-- **Languages:** [Python](https://github.com/UniRate-API/unirate-api-python) · [Node.js / TypeScript](https://github.com/UniRate-API/unirate-api-nodejs) · [Go](https://github.com/UniRate-API/unirate-api-go) · [Rust](https://github.com/UniRate-API/unirate-api-rust) · [Java](https://github.com/UniRate-API/unirate-api-java) · [Ruby](https://github.com/UniRate-API/unirate-api-ruby) · [PHP](https://github.com/UniRate-API/unirate-api-php) · [.NET](https://github.com/UniRate-API/unirate-api-dotnet) · [Swift](https://github.com/UniRate-API/unirate-api-swift)
-- **Web frameworks:** [NestJS](https://github.com/UniRate-API/nestjs-unirate) · [Django / Wagtail](https://github.com/UniRate-API/wagtail-unirate) · [FastAPI](https://github.com/UniRate-API/fastapi-unirate) · [Flask](https://github.com/UniRate-API/flask-unirate) · [React](https://github.com/UniRate-API/react-unirate) · [tRPC](https://github.com/UniRate-API/trpc-unirate)
-- **Static-site generators:** [Astro](https://github.com/UniRate-API/astro-unirate) · [Eleventy](https://github.com/UniRate-API/eleventy-unirate) · [Hugo](https://github.com/UniRate-API/hugo-unirate)
-- **Data / orchestration:** [Airflow](https://github.com/UniRate-API/airflow-provider-unirate) · [dbt](https://github.com/UniRate-API/dbt-unirate) · [LangChain](https://github.com/UniRate-API/langchain-unirate)
-- **Workflow / no-code:** [n8n](https://github.com/UniRate-API/n8n-nodes-unirate) · [Google Sheets](https://github.com/UniRate-API/unirate-sheets) · [MCP server](https://github.com/UniRate-API/unirate-mcp)
-- **Editors / tools:** [VS Code](https://github.com/UniRate-API/vscode-unirate) · [Obsidian](https://github.com/UniRate-API/obsidian-currency)
-- **Specialty bridges:** [NodaMoney (.NET)](https://github.com/UniRate-API/UniRateApi.NodaMoney)
+**Core clients (9 languages)**
+[Python](https://github.com/UniRate-API/unirate-api-python) ·
+[Node.js / TypeScript](https://github.com/UniRate-API/unirate-api-nodejs) ·
+[Go](https://github.com/UniRate-API/unirate-api-go) ·
+[Rust](https://github.com/UniRate-API/unirate-api-rust) ·
+[Java](https://github.com/UniRate-API/unirate-api-java) ·
+[Ruby](https://github.com/UniRate-API/unirate-api-ruby) ·
+[PHP](https://github.com/UniRate-API/unirate-api-php) ·
+[.NET](https://github.com/UniRate-API/unirate-api-dotnet) ·
+[Swift](https://github.com/UniRate-API/unirate-api-swift)
+
+**JavaScript / TypeScript**
+[React](https://github.com/UniRate-API/react-unirate) ·
+[Next.js](https://github.com/UniRate-API/next-unirate) ·
+[Remix](https://github.com/UniRate-API/remix-unirate) ·
+[SvelteKit](https://github.com/UniRate-API/sveltekit-unirate) ·
+[Vue](https://github.com/UniRate-API/vue-unirate) ·
+[Angular](https://github.com/UniRate-API/angular-unirate) ·
+[Nuxt](https://github.com/UniRate-API/nuxt-unirate) ·
+[NestJS](https://github.com/UniRate-API/nestjs-unirate) ·
+[tRPC](https://github.com/UniRate-API/trpc-unirate)
+
+**Static-site generators**
+[Astro](https://github.com/UniRate-API/astro-unirate) ·
+[Eleventy](https://github.com/UniRate-API/eleventy-unirate) ·
+[Hugo](https://github.com/UniRate-API/hugo-unirate) ·
+[Jekyll](https://github.com/UniRate-API/jekyll-unirate)
+
+**CMS & e-commerce**
+[Wagtail](https://github.com/UniRate-API/wagtail-unirate) ·
+[WordPress](https://github.com/UniRate-API/unirate-currency-converter) ·
+[WooCommerce](https://github.com/UniRate-API/unirate-woocs) ·
+[Drupal](https://github.com/UniRate-API/drupal-unirate) ·
+[Strapi](https://github.com/UniRate-API/strapi-plugin-unirate) ·
+[Medusa](https://github.com/UniRate-API/medusa-plugin-unirate) ·
+[Symfony](https://github.com/UniRate-API/unirate-bundle) ·
+[Laravel](https://github.com/UniRate-API/laravel-money-unirate) ·
+[Directus](https://github.com/UniRate-API/directus-extension-unirate)
+
+**Data, AI & backend**
+[LangChain (Python)](https://github.com/UniRate-API/langchain-unirate) ·
+[LangChain.js](https://github.com/UniRate-API/langchain-js-unirate) ·
+[FastAPI](https://github.com/UniRate-API/fastapi-unirate) ·
+[Flask](https://github.com/UniRate-API/flask-unirate) ·
+[Django REST Framework](https://github.com/UniRate-API/djangorestframework-unirate) ·
+[Apache Airflow](https://github.com/UniRate-API/airflow-provider-unirate) ·
+[dbt](https://github.com/UniRate-API/dbt-unirate)
+
+**Platform & tools**
+[MCP server](https://github.com/UniRate-API/unirate-mcp) ·
+[CLI](https://github.com/UniRate-API/unirate-cli) ·
+[Cloudflare Workers](https://github.com/UniRate-API/cloudflare-workers-unirate) ·
+[Home Assistant](https://github.com/UniRate-API/unirate-home-assistant) ·
+[n8n](https://github.com/UniRate-API/n8n-nodes-unirate) ·
+[Google Sheets](https://github.com/UniRate-API/unirate-sheets) ·
+[VS Code](https://github.com/UniRate-API/vscode-unirate) ·
+[Obsidian](https://github.com/UniRate-API/obsidian-currency)
+
+**Money library bridges**
+[money gem (Ruby)](https://github.com/UniRate-API/money-unirate-api) ·
+[NodaMoney (.NET)](https://github.com/UniRate-API/UniRateApi.NodaMoney)
 
 Get a free API key at [unirateapi.com](https://unirateapi.com).
 <!-- unirate-ecosystem-footer:end -->
